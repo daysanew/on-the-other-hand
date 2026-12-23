@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>On the other hand</title>
+<meta name="claude:search" content="A cozy puzzle-action game about an octopus running an undersea breakfast diner. You record one arm's shift at a time, then rewind and record the next, until up to eight takes of yourself cook together. Top-down illustrated kitchen in teal, tomato red and cream, with a tape-deck timeline and a jazz band made of arms. Like Overcooked played alone with your own past selves, or a time-loop co-op game.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Shrikhand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="stage" aria-label="The kitchen">
+    <canvas id="cv" tabindex="0" aria-label="Dolores's kitchen, seen from above"></canvas>
+    <p id="coach" role="status"></p>
+    <button id="grip" type="button" hidden>Grip</button>
+  </section>
+
+  <section id="panel">
+    <div id="menu">
+      <h1>On the Other Hand</h1>
+      <p class="lead">Dolores is an octopus with a breakfast counter, eight arms and room in her head for one of them.</p>
+      <p>Work a shift as a single arm. Then rewind, pick another arm, and work the same shift beside the first. Every arm you have recorded does exactly what you did, whether or not it still makes sense.</p>
+      <div id="days"></div>
+    </div>
+
+    <div id="play" hidden>
+      <header>
+        <button id="back" type="button">All days</button>
+        <button id="mute" type="button" aria-pressed="false">Sound on</button>
+      </header>
+      <h2 id="dname"></h2>
+      <p id="dsay"></p>
+      <div id="result" hidden></div>
+      <div id="deck">
+        <button id="rec" class="big" type="button"></button>
+        <button id="playb" type="button">Play</button>
+        <button id="start" type="button">To start</button>
+        <button id="b3" type="button">Back 3 s</button>
+        <button id="undo" type="button">Undo</button>
+        <button id="clear" type="button">Clear arm</button>
+        <button id="slow" type="button" aria-pressed="false">Half speed</button>
+        <button id="show" type="button">Watch Dolores do it</button>
+      </div>
+      <div id="tape"><div id="names"></div><div id="reel"><canvas id="tl" aria-label="Timeline. Drag to move through the shift."></canvas></div></div>
+      <p id="keys">1 to 8 choose an arm. Space starts and stops. B goes back three seconds and carries on. F grips, if holding the mouse button is a nuisance.</p>
+    </div>
+  </section>
+</main>
+<script src="sim.js"></script>
+<script src="days.js"></script>
+<script src="dolores.js"></script>
+<script src="audio.js"></script>
+<script src="draw.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
